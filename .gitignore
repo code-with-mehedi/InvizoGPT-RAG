@@ -1,0 +1,24 @@
+# Node/Next.js
+node_modules/
+.next/
+out/
+build/
+.env*.local
+
+# Python/FastAPI
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+backend/invizogpt.db
+backend/.env
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db

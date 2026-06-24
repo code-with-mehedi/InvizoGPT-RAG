@@ -1,0 +1,60 @@
+openapi: 3.0.1
+info:
+  title: InvizoGPT Support Ticket Connector
+  description: OpenAPI description for creating support tickets in InvizoGPT system.
+  version: 1.0.0
+servers:
+  - url: https://api.invizogpt.com/api/v1
+paths:
+  /copilot/actions/create-ticket:
+    post:
+      summary: Create a support ticket
+      operationId: createTicketForCopilot
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                customer_email:
+                  type: string
+                  format: email
+                  description: Contact email of the customer
+                subject:
+                  type: string
+                  description: The ticket summary/subject line
+                details:
+                  type: string
+                  description: Detailed description of the customer's problem
+                priority:
+                  type: string
+                  enum: [low, medium, high]
+                  default: medium
+              required:
+                - customer_email
+                - subject
+                - details
+      responses:
+        '201':
+          description: Ticket successfully created
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  ticket_id:
+                    type: string
+                  message:
+                    type: string
+        '401':
+          description: Unauthorized
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer

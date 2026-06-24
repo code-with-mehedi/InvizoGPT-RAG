@@ -1,0 +1,209 @@
+/* ----------------------------------------------------------------
+   Top nav
+   ---------------------------------------------------------------- */
+.home-nav {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.home-nav__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.home-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.home-nav__mark {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-text);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ----------------------------------------------------------------
+   Hero
+   ---------------------------------------------------------------- */
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+}
+
+.hero__row {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero__title {
+  font-size: 42px;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  max-width: 560px;
+}
+
+.hero__subtitle {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 12px;
+}
+
+.hero__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.chat-mock {
+  width: 100%;
+  max-width: 320px;
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.chat-mock__row {
+  display: flex;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.chat-mock__row span {
+  padding: 10px 14px;
+  border-radius: 14px;
+  max-width: 80%;
+}
+
+.chat-mock__row--in {
+  justify-content: flex-start;
+}
+
+.chat-mock__row--in span {
+  background: var(--color-fill-subtle);
+}
+
+.chat-mock__row--out {
+  justify-content: flex-end;
+}
+
+.chat-mock__row--out span {
+  background: var(--color-text);
+  color: #ffffff;
+}
+
+.chat-mock__row--typing span {
+  opacity: 0.6;
+}
+
+/* ----------------------------------------------------------------
+   Channel strip
+   ---------------------------------------------------------------- */
+.channel-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.channel-strip__name {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.channel-strip__detail {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* ----------------------------------------------------------------
+   Features
+   ---------------------------------------------------------------- */
+.section-title {
+  font-size: 26px;
+  max-width: 640px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.feature-card__title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.feature-card__detail {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* ----------------------------------------------------------------
+   CTA + footer
+   ---------------------------------------------------------------- */
+.cta__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.home-footer {
+  border-top: 1px solid var(--color-border);
+  padding: 32px 0;
+}
+
+.home-footer p {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 860px) {
+  .hero__row {
+    grid-template-columns: 1fr;
+  }
+  .hero__title {
+    font-size: 32px;
+  }
+  .channel-strip,
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}

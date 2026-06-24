@@ -1,0 +1,14 @@
+InvizoGPT Premium Warranty & Returns Guidelines
+Document Ref: WTY-2026-V2 | Effective Date: June 24, 2026
+
+1. Warranty Coverage Period
+All InvizoGPT hardware items—including smart watches, mechanical keyboards, and wireless earbuds—are covered under a 2-Year Manufacturer Warranty starting from the date of delivery. Refurbished or open-box items are covered under a limited 90-day warranty.
+
+2. Scope of Coverage (What is Covered)
+The manufacturer warranty covers internal component failures, manufacturing defects, and structural issues. Specifically, this includes battery degradation below 80% capacity within the first year, keyboard keycap switch failures, Bluetooth connection drops caused by hardware, and screen display anomalies not caused by drops or impacts.
+
+3. Exclusions (What is NOT Covered)
+This warranty does not cover damage resulting from accidents, abuse, misuse, neglect, or water damage exceeding the IP68 rating parameters. Furthermore, any unauthorized modifications, third-party software flashing, custom hardware repair attempts, or normal cosmetic wear and tear (such as keycap fading and strap scratches) will void the warranty immediately.
+
+4. Return & Refund Policy
+If you are not completely satisfied with your purchase, you may return the device in its original packaging within 30 days of receipt for a full refund. Return shipping fees are covered entirely by InvizoGPT if the device is defective upon arrival. For change-of-mind returns, a flat restocking fee of $15 will be deducted from the refund.

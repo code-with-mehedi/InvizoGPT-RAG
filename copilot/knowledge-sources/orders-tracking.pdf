@@ -1,0 +1,21 @@
+[PDF DOCUMENT PLACEHOLDER: INVIZOGPT ORDER TRACKING & LOGISTICS]
+
+Order ID Format:
+All InvizoGPT Order IDs are exactly 7 characters long, starting with the prefix 'ORD' followed by 4 digits (e.g., ORD1001, ORD1002, ORD1003).
+
+Processing & Shipping Times:
+1. Processing: All orders are processed at our warehouses within 1 to 2 business days. If an item is on backorder, processing may take up to 5 business days.
+2. Standard Shipping: Free for orders over $50. Costs $4.99 for orders under $50. Delivery takes 3 to 5 business days.
+3. Express Shipping: Costs $14.99. Delivery takes 1 to 2 business days.
+
+Shipping Carriers:
+We partner with FedEx, DHL, and USPS. The tracking number is provided in the shipping confirmation email as soon as the package leaves our warehouse.
+- FedEx tracking numbers typically look like 12 digits (e.g., 999999999999).
+- DHL tracking numbers are 10 digits.
+- USPS tracking numbers are 22 digits.
+
+Order Status Categories:
+- Processing: Your order has been received, payment verified, and the warehouse is picking and packing your items.
+- Shipped: Your package has been handed over to the shipping carrier, and a tracking number has been generated.
+- Delivered: The carrier has confirmed successful delivery to the customer's shipping address.
+- Cancelled: The order has been cancelled, and a refund has been initiated (if payment was captured).
